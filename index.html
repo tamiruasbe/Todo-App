@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+
+    <link
+      href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>Todo App Task</h1>
+        <div id="date-display"></div>
+      </header>
+
+      <div class="input-group">
+        <input type="text" id="todo-input" placeholder="Add your task here" />
+        <button class="add-btn" onclick="addTask()">Add</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="modal">
+      <div class="modal-content">
+        <h3>Edit Task</h3>
+        <input type="text" id="editInput" class="modal-input" />
+        <div class="modal-btns">
+          <button class="save-btn" onclick="saveEdit()">Update Task</button>
+          <button class="cancel-link" onclick="closeModal()">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link to external JavaScript -->
+    <script src="javaScript.js"></script>
+  </body>
+</html>
